@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+}
+
+.password-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.result-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#password-display {
+    flex: 1;
+    padding: 12px;
+    font-size: 18px;
+    border: 2px solid #e1e1e1;
+    border-radius: 8px;
+    outline: none;
+    background: #f9f9f9;
+    color: #333;
+}
+
+#copy-btn {
+    padding: 0 20px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#copy-btn:hover {
+    background-color: #357abd;
+}
+
+.settings-container {
+    margin-bottom: 20px;
+}
+
+.setting {
+    margin-bottom: 15px;
+}
+
+.setting label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 600;
+}
+
+#length-slider {
+    width: 100%;
+    cursor: pointer;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #555;
+}
+
+.option input {
+    cursor: pointer;
+}
+
+.strength-container {
+    margin-bottom: 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+#strength-text {
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.strength-meter {
+    height: 8px;
+    background: #eee;
+    border-radius: 4px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+#strength-bar {
+    height: 100%;
+    width: 50%;
+    background: #ffc107;
+    transition: width 0.3s, background 0.3s;
+}
+
+#generate-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.3s;
+}
+
+#generate-btn:hover {
+    background-color: #27ae60;
+}
+
+#generate-btn:active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 400px) {
+    .options-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .password-card {
+        padding: 20px;
+    }
+}
